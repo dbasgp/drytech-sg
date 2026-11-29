@@ -1,6 +1,6 @@
 // src/data/products.ts
 // DryTech.sg — DBA dehumidifier product data
-// Specs sourced from dba.sg product pages (verified July 2026).
+// Specs sourced from dba.sg product pages (UTC series rechecked 29 Nov 2026).
 // Prices intentionally omitted — this is a lead-gen showcase, not a store.
 
 export type SpaceType = "residential" | "commercial" | "industrial";
@@ -29,9 +29,9 @@ export interface ProductLine {
 export const brandHighlights = [
   "Ultra-slim ceiling-mounted profile — hides above a false ceiling",
   "Whole-house / whole-space dehumidification via ducting",
-  "Built-in drain pump lifts condensate up to 1.8 m (no gravity-drain limit)",
+  "Built-in drain pump lifts condensate up to 1.4 m (no gravity-drain limit)",
   "Smart control: Tuya app over WiFi + RS485 Modbus for BMS integration",
-  "Quiet operation — 39–50 dB(A) depending on model",
+  "Quiet operation — 37–50 dB(A) on the Ultra-Thin Ceiling series",
   "Energy efficient, designed for Singapore's high-humidity climate",
 ];
 
@@ -60,14 +60,14 @@ export const productLines: ProductLine[] = [
         capacity: "20 L/day",
         tagline: "The slim choice for homes and small offices",
         description:
-          "The entry-level Ultra-Thin ceiling unit — 200mm slim, 28 kg, fits above any standard false ceiling. Removes 20L of moisture daily at 39 dB(A), serving homes and offices up to 400 sq ft. Built-in UV-C light, Tuya WiFi app, and RS485 Modbus included as standard.",
+          "The entry-level Ultra-Thin ceiling unit — 201mm slim, 28 kg, fits above any standard false ceiling. Removes 20L of moisture daily at 39 dB(A), serving homes and offices up to 400 sq ft. Built-in UV-C light, Tuya WiFi app, and RS485 Modbus included as standard.",
         bestFor: ["residential", "commercial"],
         highlights: [
           "20 L/day at 30°C 80%RH — 9.9 L/day at 26.7°C 60%RH",
-          "865 × 376 × 200 mm (W×D×H) — ultra-slim 200mm profile",
+          "865 × 376 × 201 mm (W×D×H) — ultra-slim 201mm profile",
           "28 kg — fits inside standard false ceiling void",
           "39 dB(A) noise level, 220 CMH airflow",
-          "1.8 m condensate pump lift — drain to any point",
+          "1.4 m condensate pump lift — drain to any point",
           "200–400 sq ft coverage",
           "Tuya WiFi app + RS485 Modbus (BMS / smart home)",
           "Built-in UV-C sterilisation light",
@@ -76,6 +76,53 @@ export const productLines: ProductLine[] = [
         image: "/images/products/dba-utc20.jpg?v=2",
         sourceUrl: "https://www.dba.sg/products/dba-utc20-ultra-thin-ceiling-dehumidifier",
         enquiryText: "Hi DBA, I'm interested in the DBA-UTC20 (20L/day ultra-thin ceiling dehumidifier). Could you share more details and a quote for Singapore?",
+      },
+      {
+        id: "dba-utc22",
+        name: "DBA-UTC22",
+        line: "Ultra-Thin Ceiling",
+        capacity: "22 L/day",
+        tagline: "22 litres a day in the same slim ceiling chassis",
+        description:
+          "A slim Ultra-Thin ceiling unit for apartments, bedrooms and small offices — 201 mm high and 27 kg, on the same 865 × 376 mm footprint as the UTC20. Removes 22L of moisture daily at 37 dB(A), covering 200–400 sq ft. Built-in UV-C light, Tuya WiFi app, and RS485 Modbus included as standard.",
+        bestFor: ["residential", "commercial"],
+        highlights: [
+          "22 L/day at 30°C 80%RH — 11 L/day at 26.7°C 60%RH",
+          "865 × 376 × 201 mm (W×D×H) — ultra-slim 201mm profile",
+          "27 kg — fits inside a standard false ceiling void",
+          "37 dB(A) noise level, 220 CMH airflow",
+          "1.4 m condensate pump lift — drain to any point",
+          "200–400 sq ft coverage",
+          "Tuya WiFi app + RS485 Modbus (BMS / smart home)",
+          "Built-in UV-C sterilisation light",
+          "198W rated / 330W max · R290 refrigerant",
+        ],
+        image: "/images/products/dba-utc22.jpg?v=2",
+        sourceUrl: "https://www.dba.sg/products/dba-utc22-ultra-thin",
+        enquiryText: "Hi DBA, I'm interested in the DBA-UTC22 (22L/day ultra-thin ceiling dehumidifier). Could you share more details and a quote for Singapore?",
+      },
+      {
+        id: "dba-utc55",
+        name: "DBA-UTC55",
+        line: "Ultra-Thin Ceiling",
+        capacity: "55 L/day",
+        tagline: "Mid-capacity control for larger homes and small floors",
+        description:
+          "A mid-capacity Ultra-Thin ceiling dehumidifier for larger homes, villas and small commercial floors. At 238mm high and 38 kg, the UTC55 removes 55L per day while remaining hidden above a false ceiling, covering 800–1,000 sq ft.",
+        bestFor: ["residential", "commercial"],
+        highlights: [
+          "55 L/day at 30°C 80%RH — 30 L/day at 26.7°C 60%RH",
+          "970 × 436 × 238 mm (W×D×H), 38 kg",
+          "46 dB(A) noise level, 600 CMH airflow",
+          "1.4 m condensate pump lift",
+          "800–1,000 sq ft coverage",
+          "Tuya WiFi app + RS485 Modbus (BMS / smart home)",
+          "Built-in UV-C sterilisation light",
+          "700W rated / 930W max · R32 refrigerant",
+        ],
+        image: "/images/products/dba-utc55.jpg?v=2",
+        sourceUrl: "https://www.dba.sg/products/dba-utc55-ultra-thin",
+        enquiryText: "Hi DBA, I'm interested in the DBA-UTC55 (55L/day ultra-thin ceiling dehumidifier). Could you share more details and a quote for Singapore?",
       },
       {
         id: "dba-utc68",
@@ -90,7 +137,7 @@ export const productLines: ProductLine[] = [
           "68 L/day at 30°C 80%RH — 42 L/day at 26.7°C 60%RH",
           "1010 × 500 × 240 mm (W×D×H), 42 kg",
           "48 dB(A) noise level, 500 CMH airflow",
-          "1.8 m condensate pump lift",
+          "1.4 m condensate pump lift",
           "800–1,000 sq ft coverage",
           "Tuya WiFi app + RS485 Modbus (BMS / smart home)",
           "Built-in UV-C sterilisation light",
@@ -113,7 +160,7 @@ export const productLines: ProductLine[] = [
           "120 L/day at 30°C 80%RH — 53 L/day at 26.7°C 60%RH",
           "1075 × 746 × 310 mm (W×D×H), 64 kg",
           "50 dB(A) noise level, 890 CMH airflow",
-          "1.8 m condensate pump lift",
+          "1.4 m condensate pump lift",
           "1,300–1,500 sq ft coverage",
           "Tuya WiFi app + RS485 Modbus (BMS / smart home)",
           "Built-in UV-C sterilisation light",

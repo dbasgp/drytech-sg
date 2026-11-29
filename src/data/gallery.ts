@@ -1,8 +1,11 @@
 // src/data/gallery.ts
-// Product photo galleries, sourced from dba.sg product pages (July 2026).
+// Product photo galleries, sourced from dba.sg product pages.
+// UTC22 / UTC55 added from the live catalogues on 29 Nov 2026.
 
 export const gallery: Record<string, string[]> = {
   "dba-utc20": ["/images/products/gallery/dba-utc20-1.jpg", "/images/products/gallery/dba-utc20-2.jpg", "/images/products/gallery/dba-utc20-3.jpg", "/images/products/gallery/dba-utc20-4.jpg", "/images/products/gallery/dba-utc20-5.jpg", "/images/products/gallery/dba-utc20-6.jpg", "/images/products/gallery/dba-utc20-7.jpg", "/images/products/gallery/dba-utc20-8.jpg", "/images/products/gallery/dba-utc20-9.jpg"],
+  "dba-utc22": ["/images/products/gallery/dba-utc22-1.jpg", "/images/products/gallery/dba-utc22-2.jpg"],
+  "dba-utc55": ["/images/products/gallery/dba-utc55-1.jpg", "/images/products/gallery/dba-utc55-2.jpg", "/images/products/gallery/dba-utc55-3.jpg", "/images/products/gallery/dba-utc55-4.jpg", "/images/products/gallery/dba-utc55-5.jpg", "/images/products/gallery/dba-utc55-6.jpg", "/images/products/gallery/dba-utc55-7.jpg", "/images/products/gallery/dba-utc55-8.jpg", "/images/products/gallery/dba-utc55-9.jpg"],
   "dba-utc68": ["/images/products/gallery/dba-utc68-1.jpg", "/images/products/gallery/dba-utc68-2.jpg", "/images/products/gallery/dba-utc68-3.jpg", "/images/products/gallery/dba-utc68-4.jpg", "/images/products/gallery/dba-utc68-5.jpg", "/images/products/gallery/dba-utc68-6.jpg", "/images/products/gallery/dba-utc68-7.jpg", "/images/products/gallery/dba-utc68-8.jpg"],
   "dba-utc120": ["/images/products/gallery/dba-utc120-1.jpg", "/images/products/gallery/dba-utc120-2.jpg", "/images/products/gallery/dba-utc120-3.jpg", "/images/products/gallery/dba-utc120-4.jpg", "/images/products/gallery/dba-utc120-5.jpg", "/images/products/gallery/dba-utc120-6.jpg", "/images/products/gallery/dba-utc120-7.jpg", "/images/products/gallery/dba-utc120-8.jpg"],
   "dba-gec68ld-hp": ["/images/products/gallery/dba-gec68ld-hp-1.jpg", "/images/products/gallery/dba-gec68ld-hp-2.jpg", "/images/products/gallery/dba-gec68ld-hp-3.jpg", "/images/products/gallery/dba-gec68ld-hp-4.jpg", "/images/products/gallery/dba-gec68ld-hp-5.jpg", "/images/products/gallery/dba-gec68ld-hp-6.jpg", "/images/products/gallery/dba-gec68ld-hp-7.jpg", "/images/products/gallery/dba-gec68ld-hp-8.jpg"],

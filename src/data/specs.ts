@@ -1,5 +1,7 @@
 // src/data/specs.ts
-// Full specification tables, sourced from dba.sg product pages (July 2026).
+// Full specification tables, sourced from dba.sg product pages.
+// Ultra-Thin Ceiling series rechecked against the live catalogues on 29 Nov 2026.
+// Pump max. head is 1.4 m on every UTC model (owner decision; matches the spec tables).
 
 export type SpecRow = [label: string, value: string];
 
@@ -20,9 +22,49 @@ export const specs: Record<string, SpecRow[]> = {
     ["Operational Temperature", "5-40℃"],
     ["Air Outlet Size", "⌀146mm"],
     ["Air Inlet Size", "⌀146mm"],
-    ["Pump Max. Head", "1.8m"],
+    ["Pump Max. Head", "1.4m"],
     ["Weight", "28kg"],
     ["Dimension", "L865 × W376 × H201mm"],
+  ],
+  "dba-utc22": [
+    ["Model", "DBA-UTC22"],
+    ["Dehumidifying Capacity(30℃ 80%RH)", "22L/Day"],
+    ["Dehumidifying Capacity(26.7℃ 60%RH)", "11L/Day"],
+    ["Cover Area", "200-400sqft"],
+    ["Air Flow", "220m³/hr"],
+    ["Noise Level", "37dB"],
+    ["Voltage", "220-240V / 50hz"],
+    ["Rated Power", "198W"],
+    ["Max. Power", "330W"],
+    ["Rated Current", "0.9A"],
+    ["Max. Current", "1.55A"],
+    ["Refrigerant", "R290/100g"],
+    ["Operational Temperature", "5-40℃"],
+    ["Air Outlet Size", "⌀146mm"],
+    ["Air Inlet Size", "⌀146mm"],
+    ["Pump Max. Head", "1.4m"],
+    ["Weight", "27kg"],
+    ["Dimension", "L865 × W376 × H201mm"],
+  ],
+  "dba-utc55": [
+    ["Model", "DBA-UTC55"],
+    ["Dehumidifying Capacity(30℃ 80%RH)", "55L/Day"],
+    ["Dehumidifying Capacity(26.7℃ 60%RH)", "30L/Day"],
+    ["Cover Area", "800-1000sqft"],
+    ["Air Flow", "600m³/hr"],
+    ["Noise Level", "46dB"],
+    ["Voltage", "220-240V / 50hz"],
+    ["Rated Power", "700W"],
+    ["Max. Power", "930W"],
+    ["Rated Current", "3.2A"],
+    ["Max. Current", "4.3A"],
+    ["Refrigerant", "R32/300g"],
+    ["Operational Temperature", "5-40℃"],
+    ["Air Outlet Size", "⌀146mm"],
+    ["Air Inlet Size", "⌀146mm"],
+    ["Pump Max. Head", "1.4m"],
+    ["Weight", "38kg"],
+    ["Dimension", "L970 × W436 × H238mm"],
   ],
   "dba-utc68": [
     ["Model", "DBA-UTC68"],
@@ -40,7 +82,7 @@ export const specs: Record<string, SpecRow[]> = {
     ["Operational Temperature", "5-40℃"],
     ["Air Outlet Size", "⌀146mm"],
     ["Air Inlet Size", "⌀146mm"],
-    ["Pump Max. Head", "1.8m"],
+    ["Pump Max. Head", "1.4m"],
     ["Weight", "42kg"],
     ["Dimension", "L1010 × W500 × H240mm"],
   ],
@@ -60,7 +102,7 @@ export const specs: Record<string, SpecRow[]> = {
     ["Operational Temperature", "5-40℃"],
     ["Air Outlet Size", "⌀196mm"],
     ["Air Inlet Size", "⌀196mm x 2"],
-    ["Pump Max. Head", "1.8m"],
+    ["Pump Max. Head", "1.4m"],
     ["Weight", "64kg"],
     ["Dimension", "L1075 × W746 × H310mm"],
   ],
